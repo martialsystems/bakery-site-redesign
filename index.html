@@ -178,9 +178,9 @@ figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 .crowd-pics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:22px}
 .lead-time{font-size:15px;color:var(--soft);margin:18px 0 14px}
 .quotes{display:grid;gap:16px}
-.quotes blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
-.quotes p{margin:0 0 10px}
-.quotes footer{background:none;color:var(--soft);font-size:14px;padding:0}
+.quotes blockquote,.crowd-quote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:16px 18px}
+.quotes p,.crowd-quote p{margin:0 0 8px}
+.quotes footer,.crowd-quote footer{background:none;color:var(--soft);font-size:14px;padding:0}
 .visit-grid{display:grid;gap:26px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
 .card h3{font-size:22px;margin-bottom:10px}
@@ -207,6 +207,14 @@ footer p{margin:6px 0}
 .wide-print img{width:100%;aspect-ratio:4/3;object-fit:cover}
 @media (min-width:760px){.wide-print img{aspect-ratio:16/7}}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.diet{display:inline-flex;align-items:center;margin:0 0 0 .35em;padding:.12em .45em;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--soft);font-size:12px;font-weight:600;letter-spacing:.02em;line-height:1.2;white-space:nowrap;text-decoration:none;vertical-align:1px}
+.diet abbr{text-decoration:none;border:0;font:inherit;cursor:help}
+.diet-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:-8px 0 22px;font-size:13px;color:var(--soft)}
+.diet-legend .diet{margin:0}
+.quote-band{padding:18px 0 0}
+.quote-band .quotes{max-width:40em}
+.crowd-quote{margin:18px 0 14px}
 @media (min-width:760px){
  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
  .pile{height:380px}
@@ -259,24 +267,37 @@ footer p{margin:6px 0}
  <li><a href="order.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>Order ahead online</span></a></li>
 </ul></div>
 
+<section class="quote-band" aria-label="Customer quote">
+ <div class="wrap">
+  <div class="quotes">
+   <blockquote>
+    <p>The fruit tart I ordered Friday was gone by Saturday breakfast. We will be back.</p>
+    <footer>C. Nguyen</footer>
+   </blockquote>
+  </div>
+ </div>
+</section>
+
 <section class="block" id="menu" aria-labelledby="menu-h">
  <div class="wrap">
   <div class="sec-title"><h2 id="menu-h">What is in the case</h2><p>A short list of regulars. Each item links to its page in the online order menu.</p></div>
+  <p class="diet-legend">Dietary notes: <span class="diet"><abbr title="Vegetarian">V</abbr></span> vegetarian · <span class="diet"><abbr title="Gluten-free">GF</abbr></span> gluten-free · some items contain nuts.</p>
   
 <section class="menu-group" aria-labelledby="g-savory">
   <div class="mg-head"><h3 id="g-savory">Savory</h3><p>Breakfast and lunch, plus a loaf to take home.</p></div>
   <div class="mg-pics"><figure><img src="img/quiche-400.webp" srcset="img/quiche-400.webp 400w, img/quiche-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of quiche"><figcaption>Quiche</figcaption></figure><figure><img src="img/breakfast-sandwich-400.webp" srcset="img/breakfast-sandwich-400.webp 400w, img/breakfast-sandwich-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of breakfast sandwich"><figcaption>Breakfast sandwich</figcaption></figure><figure><img src="img/bagels-400.webp" srcset="img/bagels-400.webp 400w, img/bagels-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of bagels"><figcaption>Bagels</figcaption></figure></div>
-  <ul class="price-list"><li><a href="order.html#quiche"><span class="row"><span class="name">Quiche</span><span class="dots" aria-hidden="true"></span><span class="price">$7 / $18</span><span class="go" aria-hidden="true"></span></span><span class="note">Mini or large, a few fillings each morning.</span><span class="vh">, order for pickup</span></a></li>
+  <ul class="price-list"><li><a href="order.html#quiche"><span class="row"><span class="name">Quiche</span><span class="diet"><abbr title="Vegetarian">V</abbr><span class="vh">, vegetarian</span></span><span class="dots" aria-hidden="true"></span><span class="price">$7 / $18</span><span class="go" aria-hidden="true"></span></span><span class="note">Mini or large, vegetable fillings most mornings.</span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#breakfast-sandwich"><span class="row"><span class="name">Breakfast sandwich</span><span class="dots" aria-hidden="true"></span><span class="price">$9</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#bagels"><span class="row"><span class="name">Bagels</span><span class="dots" aria-hidden="true"></span><span class="price">$3</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#soup"><span class="row"><span class="name">Soup of the day</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#sourdough"><span class="row"><span class="name">Sourdough loaf</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
-<li><a href="order.html#morning-bun"><span class="row"><span class="name">Morning bun</span><span class="dots" aria-hidden="true"></span><span class="price">$4.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
+</ul>
 </section>
 <section class="menu-group" aria-labelledby="g-case">
   <div class="mg-head"><h3 id="g-case">From the case</h3><p>Baked each morning and set out by the register.</p></div>
   <div class="mg-pics"><figure><img src="img/croissant-400.webp" srcset="img/croissant-400.webp 400w, img/croissant-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of croissant"><figcaption>Croissant</figcaption></figure><figure><img src="img/danish-400.webp" srcset="img/danish-400.webp 400w, img/danish-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of danish"><figcaption>Danish</figcaption></figure><figure><img src="img/cinnamon-roll-400.webp" srcset="img/cinnamon-roll-400.webp 400w, img/cinnamon-roll-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of cinnamon roll"><figcaption>Cinnamon roll</figcaption></figure></div>
-  <ul class="price-list"><li><a href="order.html#croissant"><span class="row"><span class="name">Croissant</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+  <ul class="price-list"><li><a href="order.html#morning-bun"><span class="row"><span class="name">Morning bun</span><span class="dots" aria-hidden="true"></span><span class="price">$4.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#croissant"><span class="row"><span class="name">Croissant</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#danish"><span class="row"><span class="name">Danish</span><span class="dots" aria-hidden="true"></span><span class="price">$4.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#cinnamon-roll"><span class="row"><span class="name">Cinnamon roll</span><span class="dots" aria-hidden="true"></span><span class="price">$5</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#scone"><span class="row"><span class="name">Scone</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
@@ -289,7 +310,7 @@ footer p{margin:6px 0}
   <ul class="price-list"><li><a href="order.html#fruit-tart"><span class="row"><span class="name">Fresh fruit tart</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#chocolate-tart"><span class="row"><span class="name">Chocolate tart</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#tiramisu"><span class="row"><span class="name">Tiramisu</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
-<li><a href="order.html#brownie"><span class="row"><span class="name">Brownie</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#brownie"><span class="row"><span class="name">Brownie</span><span class="diet">Contains nuts</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#cheesecake-slice"><span class="row"><span class="name">Cheesecake, by the slice</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
 </section>
   <p class="fine">A range means the price depends on size. The full list is in the online order menu.</p>
@@ -310,31 +331,20 @@ footer p{margin:6px 0}
 <li><a href="order.html#sheet-cake"><span class="row"><span class="name">Sheet cake</span><span class="dots" aria-hidden="true"></span><span class="price">$55</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#cupcakes"><span class="row"><span class="name">Cupcakes, a dozen</span><span class="dots" aria-hidden="true"></span><span class="price">$30</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#cookie-tray"><span class="row"><span class="name">Cookie tray</span><span class="dots" aria-hidden="true"></span><span class="price">$28</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
-<li><a href="order.html#fruit-tray"><span class="row"><span class="name">Fruit tray</span><span class="dots" aria-hidden="true"></span><span class="price">$36</span><span class="go" aria-hidden="true"></span></span><span class="note">Small serves about 8, large about 20.</span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#fruit-tray"><span class="row"><span class="name">Fruit tray</span><span class="diet"><abbr title="Gluten-free">GF</abbr><span class="vh">, gluten-free</span></span><span class="dots" aria-hidden="true"></span><span class="price">$36</span><span class="go" aria-hidden="true"></span></span><span class="note">Small serves about 8, large about 20.</span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#breakfast-tray"><span class="row"><span class="name">Breakfast tray</span><span class="dots" aria-hidden="true"></span><span class="price">$42</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
 <li><a href="order.html#sandwich-tray"><span class="row"><span class="name">Sandwich tray</span><span class="dots" aria-hidden="true"></span><span class="price">$48</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
     <p class="lead-time">Trays need 48 hours of notice. Custom cakes need five days. Call the shop if you need something sooner.</p>
+    <blockquote class="crowd-quote">
+     <p>Picked up a sandwich tray for the office. Everything was fresh, and the order was ready when they said.</p>
+     <footer>J. Ortega</footer>
+    </blockquote>
     <div class="ctas"><a class="btn btn-ink" href="order.html">Order a tray</a><a class="btn btn-line" href="tel:+15550102345">Call about a custom cake</a></div>
    </div>
   </div>
  </div>
 </section>
 
-<section class="block" aria-labelledby="say-h">
- <div class="wrap">
-  <div class="sec-title"><h2 id="say-h">What people say</h2></div>
-  <div class="quotes">
-   <blockquote>
-    <p>The fruit tart I ordered Friday was gone by Saturday breakfast. We will be back.</p>
-    <footer>C. Nguyen</footer>
-   </blockquote>
-   <blockquote>
-    <p>Picked up a sandwich tray for the office. Everything was fresh, and the order was ready when they said.</p>
-    <footer>J. Ortega</footer>
-   </blockquote>
-  </div>
- </div>
-</section>
 
 <section class="block" id="visit" aria-labelledby="visit-h" style="padding-top:10px">
  <div class="wrap">

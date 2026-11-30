@@ -71,6 +71,12 @@ img{display:block;max-width:100%;height:auto}
 .items .note{display:block;font-size:14px;color:var(--soft);margin:2px 0 6px;max-width:46em}
 .items .add{min-height:44px;padding:0 16px;font-size:15px}
 .items li:target{background:rgba(184,137,43,.16);outline:3px solid var(--gold);outline-offset:2px}
+.diet{display:inline-flex;align-items:center;margin:0 0 0 .35em;padding:.12em .45em;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--soft);font-size:12px;font-weight:600;letter-spacing:.02em;line-height:1.2;white-space:nowrap;vertical-align:1px}
+.diet abbr{text-decoration:none;border:0;font:inherit;cursor:help}
+.diet-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 18px;font-size:13px;color:var(--soft)}
+.diet-legend .diet{margin:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 footer{background:var(--ink);color:#e9dcc6;font-size:14px;padding:30px 0 110px}
 footer a{color:#fff}
 footer p{margin:6px 0}
@@ -133,21 +139,22 @@ footer p{margin:6px 0}
   <h2>Pickup</h2>
   <p>Oakmere shop, 14 Hearth Lane. Ready in about 20 minutes during open hours.</p>
  </div>
+ <p class="diet-legend">Dietary notes: <span class="diet"><abbr title="Vegetarian">V</abbr></span> vegetarian · <span class="diet"><abbr title="Gluten-free">GF</abbr></span> gluten-free · some items contain nuts.</p>
 
  <section class="group" aria-labelledby="g-savory">
   <h2 id="g-savory">Savory</h2>
   <ul class="items">
-   <li id="quiche"><div class="row"><span class="name">Quiche</span><span class="price">$7 / $18</span><button class="btn btn-line add" type="button" data-name="Quiche">Add</button></div><span class="note">Mini or large, a few fillings each morning.</span></li>
+   <li id="quiche"><div class="row"><span class="name">Quiche<span class="diet"><abbr title="Vegetarian">V</abbr><span class="vh">, vegetarian</span></span></span><span class="price">$7 / $18</span><button class="btn btn-line add" type="button" data-name="Quiche">Add</button></div><span class="note">Mini or large, vegetable fillings most mornings.</span></li>
    <li id="breakfast-sandwich"><div class="row"><span class="name">Breakfast sandwich</span><span class="price">$9</span><button class="btn btn-line add" type="button" data-name="Breakfast sandwich">Add</button></div></li>
    <li id="bagels"><div class="row"><span class="name">Bagels</span><span class="price">$3</span><button class="btn btn-line add" type="button" data-name="Bagels">Add</button></div></li>
    <li id="soup"><div class="row"><span class="name">Soup of the day</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Soup of the day">Add</button></div></li>
    <li id="sourdough"><div class="row"><span class="name">Sourdough loaf</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Sourdough loaf">Add</button></div></li>
-   <li id="morning-bun"><div class="row"><span class="name">Morning bun</span><span class="price">$4.50</span><button class="btn btn-line add" type="button" data-name="Morning bun">Add</button></div></li>
   </ul>
  </section>
  <section class="group" aria-labelledby="g-case">
   <h2 id="g-case">From the case</h2>
   <ul class="items">
+   <li id="morning-bun"><div class="row"><span class="name">Morning bun</span><span class="price">$4.50</span><button class="btn btn-line add" type="button" data-name="Morning bun">Add</button></div></li>
    <li id="croissant"><div class="row"><span class="name">Croissant</span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Croissant">Add</button></div></li>
    <li id="danish"><div class="row"><span class="name">Danish</span><span class="price">$4.50</span><button class="btn btn-line add" type="button" data-name="Danish">Add</button></div></li>
    <li id="cinnamon-roll"><div class="row"><span class="name">Cinnamon roll</span><span class="price">$5</span><button class="btn btn-line add" type="button" data-name="Cinnamon roll">Add</button></div></li>
@@ -162,7 +169,7 @@ footer p{margin:6px 0}
    <li id="fruit-tart"><div class="row"><span class="name">Fresh fruit tart</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Fresh fruit tart">Add</button></div></li>
    <li id="chocolate-tart"><div class="row"><span class="name">Chocolate tart</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Chocolate tart">Add</button></div></li>
    <li id="tiramisu"><div class="row"><span class="name">Tiramisu</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Tiramisu">Add</button></div></li>
-   <li id="brownie"><div class="row"><span class="name">Brownie</span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Brownie">Add</button></div></li>
+   <li id="brownie"><div class="row"><span class="name">Brownie<span class="diet">Contains nuts</span></span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Brownie">Add</button></div></li>
    <li id="cheesecake-slice"><div class="row"><span class="name">Cheesecake, by the slice</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Cheesecake, by the slice">Add</button></div></li>
   </ul>
  </section>
@@ -176,7 +183,7 @@ footer p{margin:6px 0}
    <li id="sheet-cake"><div class="row"><span class="name">Sheet cake</span><span class="price">$55</span><button class="btn btn-line add" type="button" data-name="Sheet cake">Add</button></div></li>
    <li id="cupcakes"><div class="row"><span class="name">Cupcakes, a dozen</span><span class="price">$30</span><button class="btn btn-line add" type="button" data-name="Cupcakes, a dozen">Add</button></div></li>
    <li id="cookie-tray"><div class="row"><span class="name">Cookie tray</span><span class="price">$28</span><button class="btn btn-line add" type="button" data-name="Cookie tray">Add</button></div></li>
-   <li id="fruit-tray"><div class="row"><span class="name">Fruit tray</span><span class="price">$36</span><button class="btn btn-line add" type="button" data-name="Fruit tray">Add</button></div><span class="note">Small serves about 8, large about 20.</span></li>
+   <li id="fruit-tray"><div class="row"><span class="name">Fruit tray<span class="diet"><abbr title="Gluten-free">GF</abbr><span class="vh">, gluten-free</span></span></span><span class="price">$36</span><button class="btn btn-line add" type="button" data-name="Fruit tray">Add</button></div><span class="note">Small serves about 8, large about 20.</span></li>
    <li id="breakfast-tray"><div class="row"><span class="name">Breakfast tray</span><span class="price">$42</span><button class="btn btn-line add" type="button" data-name="Breakfast tray">Add</button></div></li>
    <li id="sandwich-tray"><div class="row"><span class="name">Sandwich tray</span><span class="price">$48</span><button class="btn btn-line add" type="button" data-name="Sandwich tray">Add</button></div></li>
   </ul>
