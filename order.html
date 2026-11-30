@@ -74,21 +74,22 @@ img{display:block;max-width:100%;height:auto}
 footer{background:var(--ink);color:#e9dcc6;font-size:14px;padding:30px 0 110px}
 footer a{color:#fff}
 footer p{margin:6px 0}
-.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.97);border-top:1px solid var(--line);z-index:5}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.97);border-top:1px solid var(--line);z-index:5}
 .bar .btn{flex:1}
-.to-top{position:fixed;right:16px;bottom:calc(90px + env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:44px;height:44px;padding:0 12px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;font-weight:650;font-size:14px;cursor:pointer;box-shadow:0 4px 16px rgba(35,27,22,.14);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.to-top{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:48px;min-width:48px;height:48px;padding:0;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
 .to-top.is-on{opacity:1;visibility:visible;pointer-events:auto}
-.to-top svg{display:block;flex-shrink:0}
+.to-top svg{display:block}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (max-width:420px){
  .call-sm{display:none}
 }
 @media (min-width:760px){
  .top nav{display:flex}
- .bar{display:none}
+ .bar{background:transparent;border-top:none;pointer-events:none;padding:16px 20px calc(16px + env(safe-area-inset-bottom));justify-content:flex-start}
+ .bar > a{display:none}
+ .to-top{box-shadow:0 4px 16px rgba(35,27,22,.14)}
  footer{padding-bottom:30px}
  .cart-panel{max-height:min(70vh,480px)}
- .to-top{bottom:24px}
 }
 .toast{transition:opacity .2s ease}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}.to-top{transition:none}}
@@ -188,8 +189,7 @@ footer p{margin:6px 0}
   <p>Concept redesign by <a href="https://github.com/martialsystems">Martial Systems LLC</a>.</p>
  </div>
 </footer>
-<div class="bar"><a class="btn btn-ink" href="index.html">Back to the homepage</a><a class="btn btn-line" href="tel:+15550102345">Call</a></div>
-<button class="to-top" type="button" id="to-top" aria-label="Back to top"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Top</button>
+<div class="bar"><a class="btn btn-ink" href="index.html">Back to the homepage</a><a class="btn btn-line" href="tel:+15550102345">Call</a><button class="to-top" type="button" id="to-top" aria-label="Back to top"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 <script>
 (function(){
  var cart=[];
