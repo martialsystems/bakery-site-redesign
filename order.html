@@ -26,12 +26,31 @@ img{display:block;max-width:100%;height:auto}
 .top nav a{text-decoration:none;padding:12px 2px}
 .top nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
 .top nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.top-end{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .call-sm{font-weight:600;text-decoration:none;padding:12px 0;white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:650;text-decoration:none;border:2px solid var(--ink);font-size:16px;background:transparent;color:var(--ink);font-family:inherit;cursor:pointer}
 .btn-ink{background:var(--ink);color:var(--paper)}
 .btn-ink:hover{background:#3a2d25}
 .btn-line:hover{background:var(--card)}
 .btn:disabled{opacity:.55;cursor:not-allowed}
+.cart-wrap{position:relative}
+.cart-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;font-weight:650;font-size:15px;cursor:pointer}
+.cart-btn[aria-expanded="true"]{background:var(--ink);color:var(--paper)}
+.cart-count{display:none;min-width:1.4em;height:1.4em;padding:0 5px;border-radius:999px;background:var(--gold);color:var(--ink);font-size:13px;line-height:1.4em;text-align:center;font-variant-numeric:tabular-nums}
+.cart-btn[aria-expanded="true"] .cart-count{background:var(--paper);color:var(--ink)}
+.cart-count.is-on{display:inline-block}
+.cart-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(340px,calc(100vw - 40px));max-height:calc(100vh - 160px);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(35,27,22,.16);padding:14px;z-index:8;overflow:hidden}
+.cart-panel[hidden]{display:none}
+.cart-title{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:20px;margin:0 0 10px}
+.cart-list{list-style:none;margin:0;padding:0;overflow:auto}
+.cart-list li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.cart-list .qty{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.cart-empty{margin:4px 0 12px;color:var(--soft);font-size:15px}
+.cart-actions{display:flex;gap:8px;margin-top:12px}
+.cart-actions .btn{flex:1;min-height:44px;padding:0 14px;font-size:15px}
+.cart-note{margin:10px 0 0;font-size:14px;color:var(--soft)}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-weight:650;font-size:15px;z-index:10;box-shadow:0 6px 20px rgba(35,27,22,.2);pointer-events:none;opacity:0}
+.toast.is-on{opacity:1}
 .hero-mini{padding:28px 0 8px}
 .kicker{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
 .hero-mini h1{font-size:clamp(28px,7vw,44px)}
@@ -52,20 +71,23 @@ img{display:block;max-width:100%;height:auto}
 .items .note{display:block;font-size:14px;color:var(--soft);margin:2px 0 6px;max-width:46em}
 .items .add{min-height:44px;padding:0 16px;font-size:15px}
 .items li:target{background:rgba(184,137,43,.16);outline:3px solid var(--gold);outline-offset:2px}
-.status{min-height:1.4em;margin:0 0 18px;font-size:15px;color:var(--soft)}
-.status b{color:var(--ink)}
 footer{background:var(--ink);color:#e9dcc6;font-size:14px;padding:30px 0 110px}
 footer a{color:#fff}
 footer p{margin:6px 0}
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.97);border-top:1px solid var(--line);z-index:5}
 .bar .btn{flex:1}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:420px){
+ .call-sm{display:none}
+}
 @media (min-width:760px){
  .top nav{display:flex}
  .bar{display:none}
  footer{padding-bottom:30px}
+ .cart-panel{max-height:min(70vh,480px)}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.toast{transition:opacity .2s ease}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
 </style>
 </head>
 <body>
@@ -74,9 +96,25 @@ footer p{margin:6px 0}
  <div class="wrap">
   <a class="logo" href="index.html" aria-label="Hearth &amp; Crumb Bakery home"><img src="img/logo-180.webp" srcset="img/logo-180.webp 180w, img/logo-360.webp 360w" sizes="150px" width="180" height="70" alt="Hearth &amp; Crumb Bakery"></a>
   <nav aria-label="Main"><a href="index.html#menu">Menu</a><a href="index.html#crowd">Cakes &amp; trays</a><a href="index.html#visit">Hours &amp; directions</a><a href="order.html" aria-current="page">Order online</a></nav>
-  <a class="call-sm" href="tel:+15550102345">(555) 010-2345</a>
+  <div class="top-end">
+   <a class="call-sm" href="tel:+15550102345">(555) 010-2345</a>
+   <div class="cart-wrap">
+    <button class="cart-btn" type="button" id="cart-btn" aria-expanded="false" aria-controls="cart-panel" aria-label="Cart, empty">Cart <span class="cart-count" id="cart-count" aria-hidden="true">0</span></button>
+    <div class="cart-panel" id="cart-panel" hidden role="region" aria-labelledby="cart-title" tabindex="-1">
+     <p class="cart-title" id="cart-title">Your cart</p>
+     <ul class="cart-list" id="cart-list"></ul>
+     <p class="cart-empty" id="cart-empty">Your cart is empty.</p>
+     <div class="cart-actions">
+      <button class="btn btn-line" type="button" id="cart-clear" disabled>Clear</button>
+      <button class="btn btn-ink" type="button" id="cart-checkout">Checkout</button>
+     </div>
+     <p class="cart-note" id="cart-checkout-note" hidden>Demo only. In a live build, checkout hands off to Square, Toast, or a custom order system. Nothing is charged or sent.</p>
+    </div>
+   </div>
+  </div>
  </div>
 </header>
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 <main id="main" class="wrap">
  <section class="hero-mini">
   <p class="kicker">Pickup order</p>
@@ -90,7 +128,6 @@ footer p{margin:6px 0}
   <h2>Pickup</h2>
   <p>Oakmere shop, 14 Hearth Lane. Ready in about 20 minutes during open hours.</p>
  </div>
- <p class="status" id="status" role="status"></p>
 
  <section class="group" aria-labelledby="g-savory">
   <h2 id="g-savory">Savory</h2>
@@ -150,12 +187,136 @@ footer p{margin:6px 0}
 <div class="bar"><a class="btn btn-ink" href="index.html">Back to the homepage</a><a class="btn btn-line" href="tel:+15550102345">Call</a></div>
 <script>
 (function(){
- var status=document.getElementById('status');
+ var cart=[];
+ var toast=document.getElementById('toast');
+ var cartBtn=document.getElementById('cart-btn');
+ var panel=document.getElementById('cart-panel');
+ var list=document.getElementById('cart-list');
+ var empty=document.getElementById('cart-empty');
+ var countEl=document.getElementById('cart-count');
+ var clearBtn=document.getElementById('cart-clear');
+ var checkoutBtn=document.getElementById('cart-checkout');
+ var checkoutNote=document.getElementById('cart-checkout-note');
+ var toastTimer;
+ var toastHideTimer;
+
+ function totalQty(){
+  var n=0,i;
+  for(i=0;i<cart.length;i++) n+=cart[i].qty;
+  return n;
+ }
+
+ function setCartLabel(){
+  var n=totalQty();
+  var label=n===0?'Cart, empty':(n===1?'Cart, 1 item':'Cart, '+n+' items');
+  cartBtn.setAttribute('aria-label',label);
+  countEl.textContent=String(n);
+  if(n>0) countEl.classList.add('is-on');
+  else countEl.classList.remove('is-on');
+ }
+
+ function renderCart(){
+  list.textContent='';
+  var i;
+  if(cart.length===0){
+   empty.hidden=false;
+   list.hidden=true;
+   clearBtn.disabled=true;
+  }else{
+   empty.hidden=true;
+   list.hidden=false;
+   clearBtn.disabled=false;
+   for(i=0;i<cart.length;i++){
+    var li=document.createElement('li');
+    var name=document.createElement('span');
+    name.textContent=cart[i].name;
+    var qty=document.createElement('span');
+    qty.className='qty';
+    qty.textContent='×'+cart[i].qty;
+    li.appendChild(name);
+    li.appendChild(qty);
+    list.appendChild(li);
+   }
+  }
+  setCartLabel();
+ }
+
+ function showToast(){
+  toast.textContent='Added to cart';
+  toast.classList.add('is-on');
+  clearTimeout(toastTimer);
+  clearTimeout(toastHideTimer);
+  toastTimer=setTimeout(function(){
+   toast.classList.remove('is-on');
+   toastHideTimer=setTimeout(function(){ toast.textContent=''; }, 250);
+  }, 2000);
+ }
+
+ function openCart(){
+  panel.hidden=false;
+  cartBtn.setAttribute('aria-expanded','true');
+  panel.focus();
+ }
+
+ function closeCart(){
+  if(panel.hidden) return;
+  var returnFocus=panel.contains(document.activeElement);
+  panel.hidden=true;
+  cartBtn.setAttribute('aria-expanded','false');
+  if(returnFocus) cartBtn.focus();
+ }
+
+ function toggleCart(){
+  if(panel.hidden) openCart();
+  else closeCart();
+ }
+
  document.querySelectorAll('.add').forEach(function(btn){
   btn.addEventListener('click',function(){
-   status.innerHTML='Demo only: <b>'+btn.getAttribute('data-name')+'</b> would be added in a live order system. Nothing is charged or sent.';
+   var name=btn.getAttribute('data-name')||'Item';
+   var i,found=false;
+   for(i=0;i<cart.length;i++){
+    if(cart[i].name===name){ cart[i].qty+=1; found=true; break; }
+   }
+   if(!found) cart.push({name:name,qty:1});
+   renderCart();
+   showToast();
   });
  });
+
+ cartBtn.addEventListener('click',function(e){
+  e.stopPropagation();
+  toggleCart();
+ });
+
+ clearBtn.addEventListener('click',function(){
+  cart=[];
+  checkoutNote.hidden=true;
+  renderCart();
+ });
+
+ checkoutBtn.addEventListener('click',function(){
+  checkoutNote.hidden=false;
+ });
+
+ document.addEventListener('keydown',function(e){
+  if(e.key==='Escape' && !panel.hidden){
+   e.preventDefault();
+   closeCart();
+  }
+ });
+
+ document.addEventListener('pointerdown',function(e){
+  if(panel.hidden) return;
+  if(!e.target.closest('.cart-wrap')) closeCart();
+ });
+
+ document.addEventListener('focusin',function(e){
+  if(panel.hidden) return;
+  if(!e.target.closest('.cart-wrap')) closeCart();
+ });
+
+ renderCart();
 })();
 </script>
 </body>
