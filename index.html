@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Crumb Bakery | Bread, tarts, and cakes</title>
+<meta name="description" content="Hearth &amp; Crumb is a neighborhood bakery in Oakmere. Bread, tarts, cakes, and breakfast, plus trays for gatherings. Order ahead for pickup or call (555) 010-2345.">
+<link rel="canonical" href="https://martialsystems.github.io/bakery-site-redesign/">
+<meta name="theme-color" content="#f7efe2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hearth &amp; Crumb Bakery">
+<meta property="og:description" content="A neighborhood bakery of bread, tarts, cakes, and breakfast. Order ahead for pickup.">
+<meta property="og:url" content="https://martialsystems.github.io/bakery-site-redesign/">
+<meta property="og:image" content="https://martialsystems.github.io/bakery-site-redesign/img/fruit-tart-800.webp">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="image" href="img/fruit-tart-400.webp" imagesrcset="img/fruit-tart-400.webp 400w, img/fruit-tart-800.webp 800w" imagesizes="(min-width: 900px) 300px, 55vw">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Bakery",
+ "@id": "https://martialsystems.github.io/bakery-site-redesign/#bakery",
+ "name": "Hearth & Crumb Bakery",
+ "description": "A neighborhood bakery of bread, tarts, cakes, and breakfast, with trays for gatherings. This page is a public demo of a fast static front page that hands off to a hosted ordering platform.",
+ "url": "https://martialsystems.github.io/bakery-site-redesign/",
+ "telephone": "+1-555-010-2345",
+ "image": [
+  "https://martialsystems.github.io/bakery-site-redesign/img/fruit-tart-800.webp",
+  "https://martialsystems.github.io/bakery-site-redesign/img/croissant-800.webp"
+ ],
+ "logo": "https://martialsystems.github.io/bakery-site-redesign/img/logo-360.png",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "14 Hearth Lane",
+  "addressLocality": "Oakmere",
+  "addressCountry": "US"
+ },
+ "hasMenu": "https://martialsystems.github.io/bakery-site-redesign/#menu",
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Tuesday",
+   "opens": "07:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Wednesday",
+   "opens": "07:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Thursday",
+   "opens": "07:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Friday",
+   "opens": "07:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Saturday",
+   "opens": "08:00",
+   "closes": "16:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "https://schema.org/Sunday",
+   "opens": "08:00",
+   "closes": "13:00"
+  }
+ ],
+ "servesCuisine": [
+  "Bakery",
+  "Breakfast",
+  "Sandwiches"
+ ],
+ "acceptsReservations": false,
+ "potentialAction": {
+  "@type": "OrderAction",
+  "target": {
+   "@type": "EntryPoint",
+   "urlTemplate": "https://martialsystems.github.io/bakery-site-redesign/order.html",
+   "actionPlatform": [
+    "https://schema.org/DesktopWebPlatform",
+    "https://schema.org/MobileWebPlatform"
+   ]
+  },
+  "deliveryMethod": "https://schema.org/OnSitePickup"
+ }
+}
+</script>
+<style>
+:root{--paper:#f7efe2;--paper2:#efe3cf;--ink:#231b16;--soft:#5a4a3f;--gold:#b8892b;--line:#d9c7aa;--card:#fffaf2;--red:#9e2f2a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{text-wrap:balance;font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.top{border-bottom:1px solid var(--line);background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo img{width:150px;height:auto}
+.top nav{display:none;gap:22px;font-size:15px}
+.top nav a{text-decoration:none;padding:12px 2px}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.call-sm{font-weight:600;text-decoration:none;padding:12px 0;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:650;text-decoration:none;border:2px solid var(--ink);font-size:16px}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:#3a2d25}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--card)}
+.hero{padding:34px 0 26px}
+.hero .wrap{display:grid;gap:26px}
+.kicker{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
+.hero h1{font-size:clamp(34px,8.5vw,60px);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;background:linear-gradient(transparent 62%, rgba(184,137,43,.35) 62%);padding:0 .08em}
+.lede{text-wrap:pretty;font-size:18px;color:var(--soft);max-width:34em;margin:16px 0 22px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.today{margin-top:18px;font-size:15px;color:var(--soft)}
+.today b{color:var(--ink)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8a8a8a;margin-right:7px;vertical-align:1px}
+.dot.open{background:#2f7d4f}
+.pile{position:relative;height:300px;max-width:440px;margin:0 auto;width:100%}
+.pile img{position:absolute;background:#fff;padding:8px 8px 26px;box-shadow:0 1px 2px rgba(0,0,0,.18),0 8px 22px rgba(60,40,20,.14);border-radius:2px}
+.pile .p1{width:58%;left:20%;top:6px;transform:rotate(-2.5deg);z-index:2}
+.pile .p2{width:42%;left:0;top:120px;transform:rotate(-7deg)}
+.pile .p3{width:42%;right:0;top:110px;transform:rotate(6deg);z-index:3}
+.tape{position:absolute;width:74px;height:22px;background:rgba(230,214,170,.75);z-index:4;left:44%;top:-4px;transform:rotate(-4deg)}
+.credit{font-size:12px;color:var(--soft);text-align:center;margin-top:6px}
+.strip{background:var(--ink);color:var(--paper)}
+.strip .wrap{display:grid;gap:0;margin:0 auto;padding:10px 20px;font-size:16px}
+.ilist{list-style:none;margin:0;padding:0}
+.ilist a{display:grid;grid-template-columns:20px auto 1fr;justify-items:start;column-gap:12px;align-items:center;min-height:44px;text-underline-offset:3px}
+.ilist svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.strip a{color:var(--paper)}
+.strip svg{color:#e6c77d}
+.ilist a{text-decoration:none}
+.ilist a>span:not(.new),.ilist address{text-decoration:underline;text-underline-offset:3px}
+.addr-name{font-weight:600;margin:0 0 2px;font-size:18px}
+.ilist a.multi{align-items:start;padding:10px 0}
+.ilist a.multi svg{margin-top:2px}
+.ilist address{font-style:normal}
+.ilist-card svg{color:var(--gold)}
+section.block{padding:52px 0}
+.sec-title{display:flex;flex-direction:column;gap:6px;margin-bottom:26px}
+.sec-title h2{font-size:clamp(28px,6vw,40px)}
+.sec-title h2:after{content:"";display:block;width:84px;height:9px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 9'%3E%3Cpath d='M2 6c12-4 22-4 33-1s26 3 47-3' fill='none' stroke='%23b8892b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+.sec-title p{text-wrap:pretty;margin:0;color:var(--soft);max-width:40em}
+.menu-group{border-top:1px solid var(--line);padding:26px 0}
+.mg-head h3{font-size:26px}
+.mg-head p{margin:4px 0 14px;color:var(--soft)}
+.mg-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.mg-pics figure,.crowd-pics figure{margin:0}
+.mg-pics img,.crowd-pics img{border-radius:6px;aspect-ratio:1;object-fit:cover;width:100%}
+figcaption{font-size:13px;color:var(--soft);margin-top:4px}
+.price-list{list-style:none;margin:0;padding:0}
+.price-list li{border-bottom:1px dashed var(--line);padding:3px 0}
+.price-list a{display:block;text-decoration:none;min-height:44px;padding:9px 10px;border-radius:6px;-webkit-tap-highlight-color:transparent}
+.price-list .row{display:flex;align-items:baseline;gap:8px}
+.price-list a:hover,.price-list a:active{background:rgba(184,137,43,.12)}
+.price-list a:hover .name{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.go{flex:none;width:8px;height:8px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:translateY(-2px) rotate(45deg);margin-left:4px}
+.price-list .note{margin:3px 0 0;padding-right:16px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.name{font-weight:600}
+.dots{flex:1;border-bottom:2px dotted #bfa983;transform:translateY(-4px);min-width:20px}
+.price{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{display:block;font-size:14px;color:var(--soft);margin-top:2px;max-width:46em}
+.fine{font-size:14px;color:var(--soft);margin:18px 0 14px}
+.crowd{background:var(--paper2)}
+.crowd-pics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:22px}
+.lead-time{font-size:15px;color:var(--soft);margin:18px 0 14px}
+.quotes{display:grid;gap:16px}
+.quotes blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.quotes p{margin:0 0 10px}
+.quotes footer{background:none;color:var(--soft);font-size:14px;padding:0}
+.visit-grid{display:grid;gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{font-size:22px;margin-bottom:10px}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours th,.hours td{text-align:left;padding:8px 0;border-bottom:1px dashed var(--line);font-weight:400}
+.hours td{text-align:right}
+.hours tr.is-today th,.hours tr.is-today td{font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.social{display:flex;gap:16px;margin-top:14px}
+.social a{min-height:44px;display:inline-flex;align-items:center}
+.hiring{border-top:1px solid var(--line)}
+.hiring .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-top:26px;padding-bottom:26px}
+.hiring p{margin:0}
+footer{background:var(--ink);color:#e9dcc6;font-size:14px;padding:30px 0 110px}
+footer a{color:#fff}
+footer p{margin:6px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.97);border-top:1px solid var(--line);z-index:5}
+.bar .btn{flex:1}
+.custom-pics{margin:18px 0 0}
+.wide-print{margin:0 0 26px;background:#fff;padding:8px;box-shadow:0 1px 2px rgba(0,0,0,.18),0 8px 22px rgba(60,40,20,.14);transform:rotate(-.6deg);max-width:760px}
+.wide-print img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:760px){.wide-print img{aspect-ratio:16/7}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (min-width:760px){
+ .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
+ .pile{height:380px}
+ .pile .p2{top:150px}.pile .p3{top:140px}
+ .strip .wrap{grid-template-columns:repeat(3,auto);justify-content:space-between;column-gap:24px}
+ .menu-group{display:grid;grid-template-columns:260px 1fr;gap:0 40px}
+ .mg-head{grid-row:1/3}
+ .mg-pics{grid-column:2;max-width:600px}
+ .price-list{grid-column:2}
+ .crowd .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ .visit-grid{grid-template-columns:1fr 1fr}
+ .top nav{display:flex}
+ .bar{display:none}
+ footer{padding-bottom:30px}
+ .quotes{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Hearth &amp; Crumb Bakery home"><img src="img/logo-180.webp" srcset="img/logo-180.webp 180w, img/logo-360.webp 360w" sizes="150px" width="180" height="70" alt="Hearth &amp; Crumb Bakery"></a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#crowd">Cakes &amp; trays</a><a href="#visit">Hours &amp; directions</a><a href="order.html">Order online</a></nav>
+  <a class="call-sm" href="tel:+15550102345">(555) 010-2345</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="kicker">Oakmere neighborhood bakery</p>
+   <h1>Bread, tarts and cake, <em>made right here.</em></h1>
+   <p class="lede">Morning buns, fruit tarts, and cheesecake on the sweet side. Breakfast sandwiches, quiche, bagels, soup, and sourdough on the other. Trays and cakes when you are feeding a crowd.</p>
+   <div class="ctas"><a class="btn btn-ink" href="order.html">Order ahead for pickup</a><a class="btn btn-line" href="#menu">See the menu</a></div>
+   <p class="today" id="today"><span class="dot" id="dot"></span><b id="todayText">Tue to Fri 7am to 6pm · Sat 8am to 4pm · Sun 8am to 1pm</b><span id="mon"> · Closed Mondays</span></p>
+  </div>
+  <div>
+   <div class="pile"><span class="tape" aria-hidden="true"></span><img class="p1" src="img/fruit-tart-400.webp" srcset="img/fruit-tart-400.webp 400w, img/fruit-tart-800.webp 800w" sizes="(min-width: 900px) 300px, 55vw" width="400" height="400" loading="eager" decoding="async" fetchpriority="high" alt="Sample photo of a fruit tart"><img class="p2" src="img/croissant-400.webp" srcset="img/croissant-400.webp 400w, img/croissant-800.webp 800w" sizes="(min-width: 900px) 240px, 40vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of croissants"><img class="p3" src="img/quiche-400.webp" srcset="img/quiche-400.webp 400w, img/quiche-800.webp 800w" sizes="(min-width: 900px) 240px, 40vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of a quiche"></div>
+   <p class="credit">Illustrated samples for this demo.</p>
+  </div>
+ </div>
+</section>
+<div class="strip"><ul class="wrap ilist">
+ <li><a href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>14 Hearth Lane, Oakmere</span></a></li>
+ <li><a href="tel:+15550102345"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.4 4.2-2 1.4a11 11 0 0 0 5.9 5.9l1.4-2 4.2 1.4v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg><span>(555) 010-2345</span></a></li>
+ <li><a href="order.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span>Order ahead online</span></a></li>
+</ul></div>
+
+<section class="block" id="menu" aria-labelledby="menu-h">
+ <div class="wrap">
+  <div class="sec-title"><h2 id="menu-h">What is in the case</h2><p>A short list of regulars. Each item links to its page in the online order menu.</p></div>
+  
+<section class="menu-group" aria-labelledby="g-savory">
+  <div class="mg-head"><h3 id="g-savory">Savory</h3><p>Breakfast and lunch, plus a loaf to take home.</p></div>
+  <div class="mg-pics"><figure><img src="img/quiche-400.webp" srcset="img/quiche-400.webp 400w, img/quiche-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of quiche"><figcaption>Quiche</figcaption></figure><figure><img src="img/breakfast-sandwich-400.webp" srcset="img/breakfast-sandwich-400.webp 400w, img/breakfast-sandwich-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of breakfast sandwich"><figcaption>Breakfast sandwich</figcaption></figure><figure><img src="img/bagels-400.webp" srcset="img/bagels-400.webp 400w, img/bagels-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of bagels"><figcaption>Bagels</figcaption></figure></div>
+  <ul class="price-list"><li><a href="order.html#quiche"><span class="row"><span class="name">Quiche</span><span class="dots" aria-hidden="true"></span><span class="price">$7 / $18</span><span class="go" aria-hidden="true"></span></span><span class="note">Mini or large, a few fillings each morning.</span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#breakfast-sandwich"><span class="row"><span class="name">Breakfast sandwich</span><span class="dots" aria-hidden="true"></span><span class="price">$9</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#bagels"><span class="row"><span class="name">Bagels</span><span class="dots" aria-hidden="true"></span><span class="price">$3</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#soup"><span class="row"><span class="name">Soup of the day</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#sourdough"><span class="row"><span class="name">Sourdough loaf</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#morning-bun"><span class="row"><span class="name">Morning bun</span><span class="dots" aria-hidden="true"></span><span class="price">$4.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
+</section>
+<section class="menu-group" aria-labelledby="g-case">
+  <div class="mg-head"><h3 id="g-case">From the case</h3><p>Baked each morning and set out by the register.</p></div>
+  <div class="mg-pics"><figure><img src="img/croissant-400.webp" srcset="img/croissant-400.webp 400w, img/croissant-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of croissant"><figcaption>Croissant</figcaption></figure><figure><img src="img/danish-400.webp" srcset="img/danish-400.webp 400w, img/danish-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of danish"><figcaption>Danish</figcaption></figure><figure><img src="img/cinnamon-roll-400.webp" srcset="img/cinnamon-roll-400.webp 400w, img/cinnamon-roll-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of cinnamon roll"><figcaption>Cinnamon roll</figcaption></figure></div>
+  <ul class="price-list"><li><a href="order.html#croissant"><span class="row"><span class="name">Croissant</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#danish"><span class="row"><span class="name">Danish</span><span class="dots" aria-hidden="true"></span><span class="price">$4.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cinnamon-roll"><span class="row"><span class="name">Cinnamon roll</span><span class="dots" aria-hidden="true"></span><span class="price">$5</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#scone"><span class="row"><span class="name">Scone</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cannoli"><span class="row"><span class="name">Cannoli</span><span class="dots" aria-hidden="true"></span><span class="price">$5</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#eclair"><span class="row"><span class="name">Eclair</span><span class="dots" aria-hidden="true"></span><span class="price">$5.50</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
+</section>
+<section class="menu-group" aria-labelledby="g-tarts">
+  <div class="mg-head"><h3 id="g-tarts">Tarts &amp; desserts</h3><p>By the slice or the piece.</p></div>
+  <div class="mg-pics"><figure><img src="img/fruit-tart-400.webp" srcset="img/fruit-tart-400.webp 400w, img/fruit-tart-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of fresh fruit tart"><figcaption>Fresh fruit tart</figcaption></figure><figure><img src="img/chocolate-tart-400.webp" srcset="img/chocolate-tart-400.webp 400w, img/chocolate-tart-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of chocolate tart"><figcaption>Chocolate tart</figcaption></figure><figure><img src="img/cheesecake-400.webp" srcset="img/cheesecake-400.webp 400w, img/cheesecake-800.webp 800w" sizes="(min-width: 900px) 180px, 30vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of cheesecake"><figcaption>Cheesecake</figcaption></figure></div>
+  <ul class="price-list"><li><a href="order.html#fruit-tart"><span class="row"><span class="name">Fresh fruit tart</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#chocolate-tart"><span class="row"><span class="name">Chocolate tart</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#tiramisu"><span class="row"><span class="name">Tiramisu</span><span class="dots" aria-hidden="true"></span><span class="price">$8</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#brownie"><span class="row"><span class="name">Brownie</span><span class="dots" aria-hidden="true"></span><span class="price">$4</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cheesecake-slice"><span class="row"><span class="name">Cheesecake, by the slice</span><span class="dots" aria-hidden="true"></span><span class="price">$7</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
+</section>
+  <p class="fine">A range means the price depends on size. The full list is in the online order menu.</p>
+  <div class="ctas"><a class="btn btn-line" href="order.html">See the full order menu</a></div>
+ </div>
+</section>
+
+<section class="block crowd" id="crowd" aria-labelledby="crowd-h">
+ <div class="wrap">
+  <div class="sec-title"><h2 id="crowd-h">Cakes, pies &amp; trays</h2><p>For birthdays, the office, or the family table. Order online or call the shop.</p></div>
+  <div class="cols">
+   <div class="crowd-pics"><figure><img src="img/cookie-tray-400.webp" srcset="img/cookie-tray-400.webp 400w, img/cookie-tray-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of cookie tray"><figcaption>Cookie tray</figcaption></figure><figure><img src="img/cheesecake-400.webp" srcset="img/cheesecake-400.webp 400w, img/cheesecake-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of cheesecake"><figcaption>Cheesecake</figcaption></figure><figure><img src="img/fruit-tray-400.webp" srcset="img/fruit-tray-400.webp 400w, img/fruit-tray-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of fruit tray"><figcaption>Fruit tray</figcaption></figure><figure><img src="img/sheet-cake-400.webp" srcset="img/sheet-cake-400.webp 400w, img/sheet-cake-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of sheet cake"><figcaption>Sheet cake</figcaption></figure><figure><img src="img/layer-cake-400.webp" srcset="img/layer-cake-400.webp 400w, img/layer-cake-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of layer cake"><figcaption>Layer cake</figcaption></figure><figure><img src="img/sandwich-tray-400.webp" srcset="img/sandwich-tray-400.webp 400w, img/sandwich-tray-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of sandwich tray"><figcaption>Sandwich tray</figcaption></figure><figure><img src="img/breakfast-tray-400.webp" srcset="img/breakfast-tray-400.webp 400w, img/breakfast-tray-800.webp 800w" sizes="(min-width: 900px) 260px, 45vw" width="400" height="400" loading="lazy" decoding="async" alt="Sample photo of breakfast tray"><figcaption>Breakfast tray</figcaption></figure></div>
+   <div>
+    <ul class="price-list"><li><a href="order.html#cheesecake-6"><span class="row"><span class="name">6" cheesecake</span><span class="dots" aria-hidden="true"></span><span class="price">$32</span><span class="go" aria-hidden="true"></span></span><span class="note">Serves 4 to 6.</span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cheesecake-9"><span class="row"><span class="name">9" cheesecake</span><span class="dots" aria-hidden="true"></span><span class="price">$48</span><span class="go" aria-hidden="true"></span></span><span class="note">Serves 8 to 12.</span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#seasonal-tart"><span class="row"><span class="name">Seasonal tart</span><span class="dots" aria-hidden="true"></span><span class="price">$42</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#layer-cake"><span class="row"><span class="name">Layer cake</span><span class="dots" aria-hidden="true"></span><span class="price">$38</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#sheet-cake"><span class="row"><span class="name">Sheet cake</span><span class="dots" aria-hidden="true"></span><span class="price">$55</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cupcakes"><span class="row"><span class="name">Cupcakes, a dozen</span><span class="dots" aria-hidden="true"></span><span class="price">$30</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#cookie-tray"><span class="row"><span class="name">Cookie tray</span><span class="dots" aria-hidden="true"></span><span class="price">$28</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#fruit-tray"><span class="row"><span class="name">Fruit tray</span><span class="dots" aria-hidden="true"></span><span class="price">$36</span><span class="go" aria-hidden="true"></span></span><span class="note">Small serves about 8, large about 20.</span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#breakfast-tray"><span class="row"><span class="name">Breakfast tray</span><span class="dots" aria-hidden="true"></span><span class="price">$42</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li>
+<li><a href="order.html#sandwich-tray"><span class="row"><span class="name">Sandwich tray</span><span class="dots" aria-hidden="true"></span><span class="price">$48</span><span class="go" aria-hidden="true"></span></span><span class="vh">, order for pickup</span></a></li></ul>
+    <p class="lead-time">Trays need 48 hours of notice. Custom cakes need five days. Call the shop if you need something sooner.</p>
+    <div class="ctas"><a class="btn btn-ink" href="order.html">Order a tray</a><a class="btn btn-line" href="tel:+15550102345">Call about a custom cake</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="block" aria-labelledby="say-h">
+ <div class="wrap">
+  <div class="sec-title"><h2 id="say-h">What people say</h2></div>
+  <div class="quotes">
+   <blockquote>
+    <p>The fruit tart I ordered Friday was gone by Saturday breakfast. We will be back.</p>
+    <footer>C. Nguyen</footer>
+   </blockquote>
+   <blockquote>
+    <p>Picked up a sandwich tray for the office. Everything was fresh, and the order was ready when they said.</p>
+    <footer>J. Ortega</footer>
+   </blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="block" id="visit" aria-labelledby="visit-h" style="padding-top:10px">
+ <div class="wrap">
+  <div class="sec-title"><h2 id="visit-h">Come by the shop</h2><p>Order ahead, or walk in for whatever is in the case.</p></div>
+  <figure class="wide-print"><img src="img/bakery-case-600.webp" srcset="img/bakery-case-600.webp 600w, img/bakery-case-1200.webp 1200w" sizes="(min-width: 1120px) 1080px, 92vw" width="600" height="450" loading="lazy" decoding="async" alt="Sample photo of the bakery case"></figure>
+  <div class="visit-grid">
+   <div class="card">
+    <h3>Oakmere</h3>
+    <ul class="ilist ilist-card"><li><a class="multi" href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><address>14 Hearth Lane<br>Oakmere</address></a></li><li><a href="tel:+15550102345"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.4 4.2-2 1.4a11 11 0 0 0 5.9 5.9l1.4-2 4.2 1.4v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg><span>(555) 010-2345</span></a></li></ul>
+    <div class="links"><a class="btn btn-ink" href="#visit">Get directions</a><a class="btn btn-line" href="order.html">Order pickup</a></div>
+   </div>
+   <div class="card">
+    <h3>Hours</h3>
+    <table class="hours"><caption class="skip">Store hours</caption><tbody><tr data-day="Mon"><th scope="row">Monday</th><td>Closed</td></tr><tr data-day="Tue"><th scope="row">Tuesday</th><td>7am to 6pm</td></tr><tr data-day="Wed"><th scope="row">Wednesday</th><td>7am to 6pm</td></tr><tr data-day="Thu"><th scope="row">Thursday</th><td>7am to 6pm</td></tr><tr data-day="Fri"><th scope="row">Friday</th><td>7am to 6pm</td></tr><tr data-day="Sat"><th scope="row">Saturday</th><td>8am to 4pm</td></tr><tr data-day="Sun"><th scope="row">Sunday</th><td>8am to 1pm</td></tr></tbody></table>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<section class="hiring" aria-label="Jobs">
+ <div class="wrap">
+  <p><b>We are hiring:</b> cashier and prep staff, a part-time baker, and flex staff.</p>
+  <a class="btn btn-line" href="tel:+15550102345">Call about a job</a>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <p>© Hearth &amp; Crumb Bakery · 14 Hearth Lane, Oakmere · (555) 010-2345</p>
+  <p>This is a public demo of a bakery homepage concept. It is not a live shop, and the menu, hours, and address are fictional.</p>
+  <p>Concept redesign by <a href="https://github.com/martialsystems">Martial Systems LLC</a>.</p>
+ </div>
+</footer>
+<div class="bar"><a class="btn btn-ink" href="order.html">Order pickup</a><a class="btn btn-line" href="tel:+15550102345">Call</a></div>
+<script>
+(function(){
+ var H={Sun:[8,13],Mon:null,Tue:[7,18],Wed:[7,18],Thu:[7,18],Fri:[7,18],Sat:[8,16]};
+ var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false});
+ var p={};f.formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=p.weekday,h=(+p.hour%24)+(+p.minute)/60,t=H[d];
+ var row=document.querySelector('tr[data-day="'+d+'"]');if(row)row.className='is-today';
+ function fmt(n){var s=n<12?'am':'pm';return (n%12||12)+s}
+ var mon=document.getElementById('mon');if(mon)mon.remove();var txt=document.getElementById('todayText'),dot=document.getElementById('dot');
+ if(t&&h>=t[0]&&h<t[1]){dot.className='dot open';txt.textContent='Open now, until '+fmt(t[1])}
+ else if(t&&h<t[0]){txt.textContent='Opens today at '+fmt(t[0])}
+ else{var days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],i=days.indexOf(d);for(var k=1;k<8;k++){var n=days[(i+k)%7];if(H[n]){txt.textContent='Closed now · opens '+(k==1?'tomorrow':({Sun:'Sunday',Mon:'Monday',Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday'})[n])+' at '+fmt(H[n][0]);break}}}
+})();
+</script>
+</body>
+</html>

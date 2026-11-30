@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order pickup | Hearth &amp; Crumb Bakery</title>
+<meta name="description" content="Demo order page for Hearth &amp; Crumb Bakery. In a live build, checkout is handed off to the bakery's ordering platform.">
+<link rel="canonical" href="https://martialsystems.github.io/bakery-site-redesign/order.html">
+<meta name="theme-color" content="#f7efe2">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{--paper:#f7efe2;--paper2:#efe3cf;--ink:#231b16;--soft:#5a4a3f;--gold:#b8892b;--line:#d9c7aa;--card:#fffaf2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{text-wrap:balance;font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.top{border-bottom:1px solid var(--line);background:var(--paper)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;max-width:1120px}
+.logo img{width:150px;height:auto}
+.top nav{display:none;gap:22px;font-size:15px}
+.top nav a{text-decoration:none;padding:12px 2px}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.top nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
+.call-sm{font-weight:600;text-decoration:none;padding:12px 0;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:650;text-decoration:none;border:2px solid var(--ink);font-size:16px;background:transparent;color:var(--ink);font-family:inherit;cursor:pointer}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:#3a2d25}
+.btn-line:hover{background:var(--card)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.hero-mini{padding:28px 0 8px}
+.kicker{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
+.hero-mini h1{font-size:clamp(28px,7vw,44px)}
+.lede{text-wrap:pretty;font-size:18px;color:var(--soft);max-width:38em;margin:14px 0 0}
+.demo{margin:22px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.demo p{margin:0;color:var(--ink)}
+.pickup{margin:8px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.pickup h2{font-size:18px;margin:0 0 8px}
+.pickup p{margin:0;color:var(--soft);font-size:15px}
+.group{border-top:1px solid var(--line);padding:22px 0}
+.group h2{font-size:24px;margin:0 0 12px}
+.group h2:after{content:"";display:block;width:64px;height:9px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 9'%3E%3Cpath d='M2 6c12-4 22-4 33-1s26 3 47-3' fill='none' stroke='%23b8892b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat;background-size:64px 9px}
+.items{list-style:none;margin:0;padding:0}
+.items li{border-bottom:1px dashed var(--line);padding:8px 10px;border-radius:8px;scroll-margin-top:88px}
+.items .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.items .name{font-weight:600;flex:1;min-width:8em}
+.items .price{font-variant-numeric:tabular-nums;white-space:nowrap}
+.items .note{display:block;font-size:14px;color:var(--soft);margin:2px 0 6px;max-width:46em}
+.items .add{min-height:44px;padding:0 16px;font-size:15px}
+.items li:target{background:rgba(184,137,43,.16);outline:3px solid var(--gold);outline-offset:2px}
+.status{min-height:1.4em;margin:0 0 18px;font-size:15px;color:var(--soft)}
+.status b{color:var(--ink)}
+footer{background:var(--ink);color:#e9dcc6;font-size:14px;padding:30px 0 110px}
+footer a{color:#fff}
+footer p{margin:6px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.97);border-top:1px solid var(--line);z-index:5}
+.bar .btn{flex:1}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (min-width:760px){
+ .top nav{display:flex}
+ .bar{display:none}
+ footer{padding-bottom:30px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="Hearth &amp; Crumb Bakery home"><img src="img/logo-180.webp" srcset="img/logo-180.webp 180w, img/logo-360.webp 360w" sizes="150px" width="180" height="70" alt="Hearth &amp; Crumb Bakery"></a>
+  <nav aria-label="Main"><a href="index.html#menu">Menu</a><a href="index.html#crowd">Cakes &amp; trays</a><a href="index.html#visit">Hours &amp; directions</a><a href="order.html" aria-current="page">Order online</a></nav>
+  <a class="call-sm" href="tel:+15550102345">(555) 010-2345</a>
+ </div>
+</header>
+<main id="main" class="wrap">
+ <section class="hero-mini">
+  <p class="kicker">Pickup order</p>
+  <h1>Build an order</h1>
+  <p class="lede">A short demo of the handoff from the homepage. Nothing here is charged or sent to a shop.</p>
+ </section>
+ <div class="demo">
+  <p>Demo order page. In a live build this button hands off to the bakery's ordering platform: Square, Toast, or a custom order system.</p>
+ </div>
+ <div class="pickup">
+  <h2>Pickup</h2>
+  <p>Oakmere shop, 14 Hearth Lane. Ready in about 20 minutes during open hours.</p>
+ </div>
+ <p class="status" id="status" role="status"></p>
+
+ <section class="group" aria-labelledby="g-savory">
+  <h2 id="g-savory">Savory</h2>
+  <ul class="items">
+   <li id="quiche"><div class="row"><span class="name">Quiche</span><span class="price">$7 / $18</span><button class="btn btn-line add" type="button" data-name="Quiche">Add</button></div><span class="note">Mini or large, a few fillings each morning.</span></li>
+   <li id="breakfast-sandwich"><div class="row"><span class="name">Breakfast sandwich</span><span class="price">$9</span><button class="btn btn-line add" type="button" data-name="Breakfast sandwich">Add</button></div></li>
+   <li id="bagels"><div class="row"><span class="name">Bagels</span><span class="price">$3</span><button class="btn btn-line add" type="button" data-name="Bagels">Add</button></div></li>
+   <li id="soup"><div class="row"><span class="name">Soup of the day</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Soup of the day">Add</button></div></li>
+   <li id="sourdough"><div class="row"><span class="name">Sourdough loaf</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Sourdough loaf">Add</button></div></li>
+   <li id="morning-bun"><div class="row"><span class="name">Morning bun</span><span class="price">$4.50</span><button class="btn btn-line add" type="button" data-name="Morning bun">Add</button></div></li>
+  </ul>
+ </section>
+ <section class="group" aria-labelledby="g-case">
+  <h2 id="g-case">From the case</h2>
+  <ul class="items">
+   <li id="croissant"><div class="row"><span class="name">Croissant</span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Croissant">Add</button></div></li>
+   <li id="danish"><div class="row"><span class="name">Danish</span><span class="price">$4.50</span><button class="btn btn-line add" type="button" data-name="Danish">Add</button></div></li>
+   <li id="cinnamon-roll"><div class="row"><span class="name">Cinnamon roll</span><span class="price">$5</span><button class="btn btn-line add" type="button" data-name="Cinnamon roll">Add</button></div></li>
+   <li id="scone"><div class="row"><span class="name">Scone</span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Scone">Add</button></div></li>
+   <li id="cannoli"><div class="row"><span class="name">Cannoli</span><span class="price">$5</span><button class="btn btn-line add" type="button" data-name="Cannoli">Add</button></div></li>
+   <li id="eclair"><div class="row"><span class="name">Eclair</span><span class="price">$5.50</span><button class="btn btn-line add" type="button" data-name="Eclair">Add</button></div></li>
+  </ul>
+ </section>
+ <section class="group" aria-labelledby="g-tarts">
+  <h2 id="g-tarts">Tarts &amp; desserts</h2>
+  <ul class="items">
+   <li id="fruit-tart"><div class="row"><span class="name">Fresh fruit tart</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Fresh fruit tart">Add</button></div></li>
+   <li id="chocolate-tart"><div class="row"><span class="name">Chocolate tart</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Chocolate tart">Add</button></div></li>
+   <li id="tiramisu"><div class="row"><span class="name">Tiramisu</span><span class="price">$8</span><button class="btn btn-line add" type="button" data-name="Tiramisu">Add</button></div></li>
+   <li id="brownie"><div class="row"><span class="name">Brownie</span><span class="price">$4</span><button class="btn btn-line add" type="button" data-name="Brownie">Add</button></div></li>
+   <li id="cheesecake-slice"><div class="row"><span class="name">Cheesecake, by the slice</span><span class="price">$7</span><button class="btn btn-line add" type="button" data-name="Cheesecake, by the slice">Add</button></div></li>
+  </ul>
+ </section>
+ <section class="group" aria-labelledby="g-trays">
+  <h2 id="g-trays">Cakes, pies &amp; trays</h2>
+  <ul class="items">
+   <li id="cheesecake-6"><div class="row"><span class="name">6" cheesecake</span><span class="price">$32</span><button class="btn btn-line add" type="button" data-name='6" cheesecake'>Add</button></div><span class="note">Serves 4 to 6.</span></li>
+   <li id="cheesecake-9"><div class="row"><span class="name">9" cheesecake</span><span class="price">$48</span><button class="btn btn-line add" type="button" data-name='9" cheesecake'>Add</button></div><span class="note">Serves 8 to 12.</span></li>
+   <li id="seasonal-tart"><div class="row"><span class="name">Seasonal tart</span><span class="price">$42</span><button class="btn btn-line add" type="button" data-name="Seasonal tart">Add</button></div></li>
+   <li id="layer-cake"><div class="row"><span class="name">Layer cake</span><span class="price">$38</span><button class="btn btn-line add" type="button" data-name="Layer cake">Add</button></div></li>
+   <li id="sheet-cake"><div class="row"><span class="name">Sheet cake</span><span class="price">$55</span><button class="btn btn-line add" type="button" data-name="Sheet cake">Add</button></div></li>
+   <li id="cupcakes"><div class="row"><span class="name">Cupcakes, a dozen</span><span class="price">$30</span><button class="btn btn-line add" type="button" data-name="Cupcakes, a dozen">Add</button></div></li>
+   <li id="cookie-tray"><div class="row"><span class="name">Cookie tray</span><span class="price">$28</span><button class="btn btn-line add" type="button" data-name="Cookie tray">Add</button></div></li>
+   <li id="fruit-tray"><div class="row"><span class="name">Fruit tray</span><span class="price">$36</span><button class="btn btn-line add" type="button" data-name="Fruit tray">Add</button></div><span class="note">Small serves about 8, large about 20.</span></li>
+   <li id="breakfast-tray"><div class="row"><span class="name">Breakfast tray</span><span class="price">$42</span><button class="btn btn-line add" type="button" data-name="Breakfast tray">Add</button></div></li>
+   <li id="sandwich-tray"><div class="row"><span class="name">Sandwich tray</span><span class="price">$48</span><button class="btn btn-line add" type="button" data-name="Sandwich tray">Add</button></div></li>
+  </ul>
+ </section>
+</main>
+<footer>
+ <div class="wrap">
+  <p>© Hearth &amp; Crumb Bakery · 14 Hearth Lane, Oakmere · (555) 010-2345</p>
+  <p>This is a public demo of a bakery homepage concept. It is not a live shop, and the menu, hours, and address are fictional.</p>
+  <p>Concept redesign by <a href="https://github.com/martialsystems">Martial Systems LLC</a>.</p>
+ </div>
+</footer>
+<div class="bar"><a class="btn btn-ink" href="index.html">Back to the homepage</a><a class="btn btn-line" href="tel:+15550102345">Call</a></div>
+<script>
+(function(){
+ var status=document.getElementById('status');
+ document.querySelectorAll('.add').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   status.innerHTML='Demo only: <b>'+btn.getAttribute('data-name')+'</b> would be added in a live order system. Nothing is charged or sent.';
+  });
+ });
+})();
+</script>
+</body>
+</html>
