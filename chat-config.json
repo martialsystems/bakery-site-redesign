@@ -1,0 +1,20 @@
+{
+  "business": "Hearth & Crumb Bakery",
+  "greeting": "Hi! Ask me about hours, the menu, cakes and trays, or ordering ahead.",
+  "fallback": "I'm not sure about that one. Call the shop at (555) 010-2345 and we'll help.",
+  "leadAsk": "Happy to help with that. What's your name and the best phone number or email for the shop to reach you?",
+  "leadThanks": "Thanks{name}! On the live site, the shop would get your details by email and call you back about your order.",
+  "answers": [
+    {"k": ["hour", "open", "close", "today", "monday", "sunday", "saturday", "weekend", "when"], "a": "We're open Tue to Fri 7am to 6pm, Sat 8am to 4pm and Sun 8am to 1pm. Closed Mondays."},
+    {"k": ["where", "address", "location", "direction", "park", "find you"], "a": "We're at 14 Hearth Lane in Oakmere. The Hours & directions section has a map link."},
+    {"k": ["cake", "birthday", "custom", "wedding", "layer", "sheet"], "a": "Layer cakes start at $38 and sheet cakes at $55. Custom cakes need five days of notice. Want the shop to call you about one?"},
+    {"k": ["tray", "cater", "office", "party", "crowd"], "a": "Trays (cookie, fruit, breakfast, sandwich) run $28 to $48 and need 48 hours of notice. You can order online or call (555) 010-2345."},
+    {"k": ["order", "pickup", "pick up", "ahead", "online"], "a": "You can order ahead for pickup with the Order online button, or call the shop at (555) 010-2345."},
+    {"k": ["deliver", "delivery", "ship"], "a": "We're pickup only right now. Order ahead online and it'll be ready when you get here."},
+    {"k": ["gluten", "vegan", "vegetarian", "allerg", "nut", "dairy"], "a": "The menu marks V (vegetarian) and GF (gluten-free) items, and some items contain nuts. For a specific allergy, please call the shop before ordering."},
+    {"k": ["menu", "pastr", "croissant", "bread", "sourdough", "tart", "quiche", "price", "cost", "how much"], "a": "Croissants are $4, morning buns $4.50, fruit tarts $7 and sourdough loaves $8. The full menu with prices is in the What is in the case section."},
+    {"k": ["job", "hiring", "work", "apply"], "a": "We're hiring cashier and prep staff, a part-time baker, and flex staff. Call the shop to ask about a job."},
+    {"k": ["phone", "call", "contact", "email"], "a": "Call the shop at (555) 010-2345."},
+    {"k": ["hi", "hello", "hey"], "a": "Hi! What can I help you with? Hours, the menu, cakes or ordering ahead?"}
+  ]
+}
