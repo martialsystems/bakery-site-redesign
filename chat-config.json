@@ -1,55 +1,317 @@
 {
-  "business": "Hearth & Crumb Bakery",
-  "greeting": "Hi! Ask me about a menu item, hours, cakes and trays, or ordering ahead.",
-  "fallback": "I'm not sure about that one. Leave your details below and the shop will get back to you, or call (555) 010-2345.",
-  "noItem": "I don't see \"{thing}\" on the menu on this site, so I can't give a price or say whether it's available. Leave your details below and the shop will get back to you.",
-  "leadAsk": "Happy to help with that. Leave your name and a phone number or email below and the shop will get back to you.",
-  "leadThanks": "Thanks{name}! On the live site, the shop would get your details by email and call you back.",
-  "contactIntro": "The shop will get back to you during open hours.",
-  "noteHint": "What would you like to ask the shop? (300 characters max)",
-  "items": [
-    {"k": ["quiche"], "a": "Quiche is $7 mini or $18 large, vegetarian, with vegetable fillings most mornings. It's in [the menu section](./#menu)."},
-    {"k": ["breakfast sandwich", "sandwich"], "a": "The breakfast sandwich is $9."},
-    {"k": ["bagel"], "a": "Bagels are $3."},
-    {"k": ["soup"], "a": "Soup of the day is $8. The site doesn't say which soup is on today, so call (555) 010-2345 to ask."},
-    {"k": ["sourdough", "loaf", "loaves", "bread"], "a": "A sourdough loaf is $8."},
-    {"k": ["morning bun"], "a": "Morning buns are $4.50."},
-    {"k": ["croissant"], "a": "Croissants are $4."},
-    {"k": ["danish"], "a": "Danish are $4.50."},
-    {"k": ["cinnamon roll", "cinnamon bun"], "a": "Cinnamon rolls are $5."},
-    {"k": ["scone"], "a": "Scones are $4."},
-    {"k": ["cannoli", "cannolo"], "a": "Cannoli are $5."},
-    {"k": ["eclair"], "a": "Eclairs are $5.50."},
-    {"k": ["fruit tart"], "a": "A fresh fruit tart is $7."},
-    {"k": ["chocolate tart"], "a": "A chocolate tart is $7."},
-    {"k": ["seasonal tart"], "a": "The seasonal tart is $42, in the cakes, pies & trays list."},
-    {"k": ["tart"], "a": "Tarts on the menu: fresh fruit tart $7, chocolate tart $7, and a whole seasonal tart $42."},
-    {"k": ["tiramisu"], "a": "Tiramisu is $8."},
-    {"k": ["brownie"], "a": "Brownies are $4. They contain nuts."},
-    {"k": ["cheesecake"], "a": "Cheesecake is $7 a slice, $32 for a 6\" (serves 4 to 6) or $48 for a 9\" (serves 8 to 12)."},
-    {"k": ["layer cake"], "a": "A layer cake is $38. You can see it in [the cakes & trays section](./#crowd)."},
-    {"k": ["sheet cake"], "a": "A sheet cake is $55."},
-    {"k": ["custom cake", "wedding cake", "custom order"], "a": "Custom cakes need five days of notice.", "noPrice": "The site doesn't list prices for custom cakes, and they need five days of notice. Leave your details below and the shop will get back to you.", "contact": true},
-    {"k": ["cake", "birthday cake"], "a": "Cakes on the menu: layer cake $38, sheet cake $55, and cheesecake $32 (6\") or $48 (9\"). Custom cakes need five days of notice. See [the cakes & trays section](./#crowd)."},
-    {"k": ["cupcake"], "a": "Cupcakes are $30 a dozen."},
-    {"k": ["cookie tray"], "a": "A cookie tray is $28. Trays need 48 hours of notice."},
-    {"k": ["cookie"], "a": "The menu lists a cookie tray for $28 (48 hours of notice). Single cookies aren't listed on the site.", "contact": true},
-    {"k": ["fruit tray"], "a": "The fruit tray is $36 and gluten-free. Small serves about 8, large about 20. Trays need 48 hours of notice."},
-    {"k": ["breakfast tray"], "a": "A breakfast tray is $42. Trays need 48 hours of notice."},
-    {"k": ["sandwich tray"], "a": "A sandwich tray is $48. Trays need 48 hours of notice."},
-    {"k": ["tray", "cater", "catering"], "a": "Trays: cookie $28, fruit $36, breakfast $42, sandwich $48. They need 48 hours of notice. See [the cakes & trays section](./#crowd)."},
-    {"k": ["pie"], "a": "The site doesn't list any pies right now, so I can't give a price.", "contact": true}
-  ],
-  "answers": [
-    {"k": ["hour", "open", "close", "today", "monday", "tuesday", "sunday", "saturday", "weekend", "when"], "a": "Hours: Tue to Fri 7am to 6pm, Sat 8am to 4pm, Sun 8am to 1pm. Closed Mondays. See [hours & directions](./#visit)."},
-    {"k": ["where", "address", "location", "direction", "park", "find you"], "a": "We're at 14 Hearth Lane, Oakmere. See [hours & directions](./#visit) for a directions link."},
-    {"k": ["order", "pickup", "pick up", "ahead", "online"], "a": "Order ahead for pickup on [the order page](order.html), or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."},
-    {"k": ["deliver", "delivery", "ship"], "a": "The site only mentions pickup orders, not delivery. Leave your details below if you'd like to ask the shop.", "contact": true},
-    {"k": ["gluten", "vegan", "vegetarian", "allerg", "nut", "dairy"], "a": "The menu marks V (vegetarian) and GF (gluten-free) items, and some items contain nuts. For a specific allergy, call the shop before ordering."},
-    {"k": ["notice", "lead time", "how far", "advance"], "a": "Trays need 48 hours of notice and custom cakes need five days. Call the shop if you need something sooner."},
-    {"k": ["price", "prices", "cost", "menu", "how much"], "a": "Prices are in [the menu section](./#menu): pastries $4 to $5.50, tarts and desserts $4 to $8, cakes and trays $28 to $55. Ask me about a specific item for its price."},
-    {"k": ["job", "hiring", "work", "apply"], "a": "We're hiring cashier and prep staff, a part-time baker, and flex staff. Call the shop to ask about a job."},
-    {"k": ["phone", "call", "contact", "email"], "a": "Call the shop at (555) 010-2345."},
-    {"k": ["hi", "hello", "hey"], "a": "Hi! Ask me about a menu item, hours, cakes or ordering ahead."}
-  ]
+ "business": "Hearth & Crumb Bakery",
+ "greeting": "Hi! Ask me about a menu item, hours, cakes and trays, or ordering ahead.",
+ "fallback": "I'm not sure about that one. Leave your details below and the shop will get back to you, or call (555) 010-2345.",
+ "noItem": "I don't see \"{thing}\" on the menu on this site, so I can't give a price or say whether it's available. Leave your details below and the shop will get back to you.",
+ "leadAsk": "Happy to help with that. Leave your name and a phone number or email below and the shop will get back to you.",
+ "leadThanks": "Thanks{name}! On the live site, the shop would get your details by email and call you back.",
+ "contactIntro": "The shop will get back to you during open hours.",
+ "noteHint": "What would you like to ask the shop? (300 characters max)",
+ "items": [
+  {
+   "k": [
+    "quiche"
+   ],
+   "a": "Quiche is $7 mini or $18 large, vegetarian, with vegetable fillings most mornings. It's in [the menu section](./#menu)."
+  },
+  {
+   "k": [
+    "breakfast sandwich",
+    "sandwich"
+   ],
+   "a": "The breakfast sandwich is $9."
+  },
+  {
+   "k": [
+    "bagel"
+   ],
+   "a": "Bagels are $3."
+  },
+  {
+   "k": [
+    "soup"
+   ],
+   "a": "Soup of the day is $8. The site doesn't say which soup is on today, so call (555) 010-2345 to ask."
+  },
+  {
+   "k": [
+    "sourdough",
+    "loaf",
+    "loaves",
+    "bread"
+   ],
+   "a": "A sourdough loaf is $8."
+  },
+  {
+   "k": [
+    "morning bun"
+   ],
+   "a": "Morning buns are $4.50."
+  },
+  {
+   "k": [
+    "croissant"
+   ],
+   "a": "Croissants are $4."
+  },
+  {
+   "k": [
+    "danish"
+   ],
+   "a": "Danish are $4.50."
+  },
+  {
+   "k": [
+    "cinnamon roll",
+    "cinnamon bun"
+   ],
+   "a": "Cinnamon rolls are $5."
+  },
+  {
+   "k": [
+    "scone"
+   ],
+   "a": "Scones are $4."
+  },
+  {
+   "k": [
+    "cannoli",
+    "cannolo"
+   ],
+   "a": "Cannoli are $5."
+  },
+  {
+   "k": [
+    "eclair"
+   ],
+   "a": "Eclairs are $5.50."
+  },
+  {
+   "k": [
+    "fruit tart"
+   ],
+   "a": "A fresh fruit tart is $7."
+  },
+  {
+   "k": [
+    "chocolate tart"
+   ],
+   "a": "A chocolate tart is $7."
+  },
+  {
+   "k": [
+    "seasonal tart"
+   ],
+   "a": "The seasonal tart is $42, in the cakes, pies & trays list."
+  },
+  {
+   "k": [
+    "tart"
+   ],
+   "a": "Tarts on the menu: fresh fruit tart $7, chocolate tart $7, and a whole seasonal tart $42."
+  },
+  {
+   "k": [
+    "tiramisu"
+   ],
+   "a": "Tiramisu is $8."
+  },
+  {
+   "k": [
+    "brownie"
+   ],
+   "a": "Brownies are $4. They contain nuts."
+  },
+  {
+   "k": [
+    "cheesecake"
+   ],
+   "a": "Cheesecake is $7 a slice, $32 for a 6\" (serves 4 to 6) or $48 for a 9\" (serves 8 to 12)."
+  },
+  {
+   "k": [
+    "layer cake"
+   ],
+   "a": "A layer cake is $38. You can see it in [the cakes & trays section](./#crowd)."
+  },
+  {
+   "k": [
+    "sheet cake"
+   ],
+   "a": "A sheet cake is $55."
+  },
+  {
+   "k": [
+    "custom cake",
+    "wedding cake",
+    "custom order"
+   ],
+   "a": "Custom cakes need five days of notice.",
+   "noPrice": "The site doesn't list prices for custom cakes, and they need five days of notice. Leave your details below and the shop will get back to you.",
+   "contact": true
+  },
+  {
+   "k": [
+    "cake",
+    "birthday cake"
+   ],
+   "a": "Cakes on the menu: layer cake $38, sheet cake $55, and cheesecake $32 (6\") or $48 (9\"). Custom cakes need five days of notice. See [the cakes & trays section](./#crowd)."
+  },
+  {
+   "k": [
+    "cupcake"
+   ],
+   "a": "Cupcakes are $30 a dozen."
+  },
+  {
+   "k": [
+    "cookie tray"
+   ],
+   "a": "A cookie tray is $28. Trays need 48 hours of notice."
+  },
+  {
+   "k": [
+    "cookie"
+   ],
+   "a": "The menu lists a cookie tray for $28 (48 hours of notice). Single cookies aren't listed on the site.",
+   "contact": true
+  },
+  {
+   "k": [
+    "fruit tray"
+   ],
+   "a": "The fruit tray is $36 and gluten-free. Small serves about 8, large about 20. Trays need 48 hours of notice."
+  },
+  {
+   "k": [
+    "breakfast tray"
+   ],
+   "a": "A breakfast tray is $42. Trays need 48 hours of notice."
+  },
+  {
+   "k": [
+    "sandwich tray"
+   ],
+   "a": "A sandwich tray is $48. Trays need 48 hours of notice."
+  },
+  {
+   "k": [
+    "tray",
+    "cater",
+    "catering"
+   ],
+   "a": "Trays: cookie $28, fruit $36, breakfast $42, sandwich $48. They need 48 hours of notice. See [the cakes & trays section](./#crowd)."
+  },
+  {
+   "k": [
+    "pie"
+   ],
+   "a": "The site doesn't list any pies right now, so I can't give a price.",
+   "contact": true
+  }
+ ],
+ "answers": [
+  {
+   "k": [
+    "hour",
+    "open",
+    "close",
+    "today",
+    "monday",
+    "tuesday",
+    "sunday",
+    "saturday",
+    "weekend",
+    "when"
+   ],
+   "a": "Hours: Tue to Fri 7am to 6pm, Sat 8am to 4pm, Sun 8am to 1pm. Closed Mondays. See [hours & directions](./#visit)."
+  },
+  {
+   "k": [
+    "where",
+    "address",
+    "location",
+    "direction",
+    "park",
+    "find you"
+   ],
+   "a": "We're at 14 Hearth Lane, Oakmere. See [hours & directions](./#visit) for a directions link."
+  },
+  {
+   "k": [
+    "order",
+    "pickup",
+    "pick up",
+    "ahead",
+    "online"
+   ],
+   "a": "Order ahead for pickup on [the order page](order.html), or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+  },
+  {
+   "k": [
+    "deliver",
+    "delivery",
+    "ship"
+   ],
+   "a": "The site only mentions pickup orders, not delivery. Leave your details below if you'd like to ask the shop.",
+   "contact": true
+  },
+  {
+   "k": [
+    "gluten",
+    "vegan",
+    "vegetarian",
+    "allerg",
+    "nut",
+    "dairy"
+   ],
+   "a": "The menu marks V (vegetarian) and GF (gluten-free) items, and some items contain nuts. For a specific allergy, call the shop before ordering."
+  },
+  {
+   "k": [
+    "notice",
+    "lead time",
+    "how far",
+    "advance"
+   ],
+   "a": "Trays need 48 hours of notice and custom cakes need five days. Call the shop if you need something sooner."
+  },
+  {
+   "k": [
+    "price",
+    "prices",
+    "cost",
+    "menu",
+    "how much"
+   ],
+   "a": "Prices are in [the menu section](./#menu): pastries $4 to $5.50, tarts and desserts $4 to $8, cakes and trays $28 to $55. Ask me about a specific item for its price."
+  },
+  {
+   "k": [
+    "job",
+    "hiring",
+    "work",
+    "apply"
+   ],
+   "a": "We're hiring cashier and prep staff, a part-time baker, and flex staff. Call the shop to ask about a job."
+  },
+  {
+   "k": [
+    "phone",
+    "call",
+    "contact",
+    "email"
+   ],
+   "a": "Call the shop at (555) 010-2345."
+  },
+  {
+   "k": [
+    "hi",
+    "hello",
+    "hey"
+   ],
+   "a": "Hi! Ask me about a menu item, hours, cakes or ordering ahead."
+  }
+ ],
+ "noItemGeneric": "I don't see that on this site, but the shop can answer it. Leave your details below and they'll get back to you."
 }
