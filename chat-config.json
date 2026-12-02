@@ -224,7 +224,11 @@
     "weekend",
     "when"
    ],
-   "a": "Hours: Tue to Fri 7am to 6pm, Sat 8am to 4pm, Sun 8am to 1pm. Closed Mondays. See [hours & directions](./#visit)."
+   "a": "Hours: Tue to Fri 7am to 6pm, Sat 8am to 4pm, Sun 8am to 1pm. Closed Mondays. See [hours & directions](./#visit).",
+   "n": {
+    "q": "Want to order ahead for pickup?",
+    "y": "Great. Use [the order page](order.html) or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+   }
   },
   {
    "k": [
@@ -235,7 +239,11 @@
     "park",
     "find you"
    ],
-   "a": "We're at 14 Hearth Lane, Oakmere. See [hours & directions](./#visit) for a directions link."
+   "a": "We're at 14 Hearth Lane, Oakmere. See [hours & directions](./#visit) for a directions link.",
+   "n": {
+    "q": "Want to order ahead so it's ready when you arrive?",
+    "y": "Great. Use [the order page](order.html) or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+   }
   },
   {
    "k": [
@@ -245,7 +253,11 @@
     "ahead",
     "online"
    ],
-   "a": "Order ahead for pickup on [the order page](order.html), or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+   "a": "Order ahead for pickup on [the order page](order.html), or call (555) 010-2345. Orders are ready in about 20 minutes during open hours.",
+   "n": {
+    "q": "Ordering a tray or a custom cake?",
+    "y": "Trays need 48 hours of notice and custom cakes need five days. See [cakes & trays](./#crowd), then call the shop at (555) 010-2345."
+   }
   },
   {
    "k": [
@@ -265,7 +277,11 @@
     "nut",
     "dairy"
    ],
-   "a": "The menu marks V (vegetarian) and GF (gluten-free) items, and some items contain nuts. For a specific allergy, call the shop before ordering."
+   "a": "The menu marks V (vegetarian) and GF (gluten-free) items, and some items contain nuts. For a specific allergy, call the shop before ordering.",
+   "n": {
+    "q": "Want to see the menu?",
+    "y": "Here it is: [the menu section](./#menu). V marks vegetarian and GF marks gluten-free. For a specific allergy, call the shop at (555) 010-2345 before ordering."
+   }
   },
   {
    "k": [
@@ -274,7 +290,11 @@
     "how far",
     "advance"
    ],
-   "a": "Trays need 48 hours of notice and custom cakes need five days. Call the shop if you need something sooner."
+   "a": "Trays need 48 hours of notice and custom cakes need five days. Call the shop if you need something sooner.",
+   "n": {
+    "q": "Want to see the cakes and trays?",
+    "y": "Here they are: [cakes & trays](./#crowd). Call the shop at (555) 010-2345 to place one."
+   }
   },
   {
    "k": [
@@ -302,7 +322,11 @@
     "contact",
     "email"
    ],
-   "a": "Call the shop at (555) 010-2345."
+   "a": "Call the shop at (555) 010-2345.",
+   "n": {
+    "q": "Want to order ahead online instead?",
+    "y": "Great. Use [the order page](order.html) or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+   }
   },
   {
    "k": [
@@ -313,5 +337,9 @@
    "a": "Hi! Ask me about a menu item, hours, cakes or ordering ahead."
   }
  ],
- "noItemGeneric": "I don't see that on this site, but the shop can answer it. Leave your details below and they'll get back to you."
+ "noItemGeneric": "I don't see that on this site, but the shop can answer it. Leave your details below and they'll get back to you.",
+ "itemNext": {
+  "q": "Want to order ahead for pickup?",
+  "y": "Great. Use [the order page](order.html) or call (555) 010-2345. Orders are ready in about 20 minutes during open hours."
+ }
 }
